@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0284c7, #0369a1, #1e40af);
+    font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.card {
+    width: 750px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 35px;
+}
+
+/* FOTO */
+.foto img {
+    width: 180px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #0284c7;
+}
+
+/* BIODATA */
+.biodata h2 {
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.biodata > p {
+    color: #0284c7;
+    margin-bottom: 20px;
+}
+
+.detail {
+    line-height: 2;
+    color: #334155;
+}
+
+/* BUTTON */
+.button {
+    margin-top: 20px;
+}
+
+.massage,
+.follow {
+    display: inline-block;
+    width: 120px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    margin-right: 10px;
+}
+
+.massage {
+    background: #0284c7;
+}
+
+.follow {
+    background: #0f172a;
+}
+
+.button a {
+    color: white;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    color: white;
+    padding: 25px 35px;
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.slogan p {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.social a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 12px;
+}
